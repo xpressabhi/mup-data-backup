@@ -1,3 +1,5 @@
+
+
 # MongoDB Data Backup deployed with Mup
 These commands run well if meteor app deployed with mup tool. Mup creates docker for mongodb hence taking backup becomes easy with these commands.
 
@@ -36,4 +38,4 @@ Thanks to [yanickrochon](https://github.com/yanickrochon)
 
 Go to [script.sh](./script.sh)
 
-
+Replace `{user name}`, `{host name}`, and `{app name}` in `script.sh` before running.
